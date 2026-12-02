@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sunpatch Garden — a tiny season of growing</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <header>
+    <div id="titleBlock">
+      <h1>🌻 Sunpatch Garden</h1>
+      <p>Twelve spring days, twelve beds. Water, wait, harvest, sell.</p>
+    </div>
+    <div id="calBlock">
+      <div id="calHead"><span>🌸 Spring Season</span><span id="eventLine"></span></div>
+      <div id="calendar"></div>
+    </div>
+    <div id="wallet">
+      <div id="coins">🪙 0</div>
+      <div id="dayLabel">Day 1 of 12</div>
+    </div>
+  </header>
+
+  <main>
+    <section id="gardenWrap">
+      <canvas id="garden" width="760" height="560"></canvas>
+      <div id="log"></div>
+    </section>
+
+    <aside id="panel">
+      <div class="card" id="handCard">
+        <div id="hand">
+          <span id="handIcon">💧</span>
+          <span>
+            <b id="handName">Watering Can</b>
+            <small id="handHint"></small>
+          </span>
+        </div>
+        <div id="toolRow"></div>
+      </div>
+
+      <div class="card">
+        <h2>🌱 Seed Shelf</h2>
+        <div id="seedList"></div>
+      </div>
+
+      <div class="card">
+        <h2>🧺 Harvest Basket</h2>
+        <div id="basketList"></div>
+        <button id="sellBtn">Sell basket (0c)</button>
+      </div>
+
+      <button id="endDayBtn">🌙 End Day →</button>
+      <p id="howto">Damp soil grows crops overnight and doubles their yield at picking.
+      Dry soil stalls growth — two dry nights wither a crop. Watch the calendar:
+      fairs, rain and festivals change what a day is worth.</p>
+    </aside>
+  </main>
+
+  <div id="summary" hidden>
+    <div id="summaryCard">
+      <h2>🌸 The Season Turns</h2>
+      <div id="summaryStats"></div>
+      <div id="summaryRating"></div>
+      <button id="restartBtn">🌱 Plant a New Season</button>
+    </div>
+  </div>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
